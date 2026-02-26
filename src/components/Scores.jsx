@@ -1,4 +1,5 @@
 import React from 'react'
+import Statistic from './Statistic';
 
 function Scores({courseName, courseResults}){
     return(
@@ -23,6 +24,7 @@ function Scores({courseName, courseResults}){
                 ))}
             </tbody>
           </table>
+          <Statistic courseResults={courseResults}/>
         </div>
     )
 }
