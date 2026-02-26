@@ -18,7 +18,7 @@ function Scores({courseName, courseResults}){
                     <tr key={index}>
                         <td>{result.firstName}</td>
                         <td>{result.lastName}</td>
-                        <td>{result.score}</td>
+                        <td className={result.score < 50 ? "warning" : ""}>{result.score}</td>
                     </tr>
                 ))}
             </tbody>
