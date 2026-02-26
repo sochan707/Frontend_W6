@@ -1,9 +1,11 @@
 import Header from "./components/Header";
 
 function App() {
+
+  const batchName = "Fake";
   return (
     <>
-      <Header />
+      <Header batchName={batchName} />
 
       <main className="scores-container">
         <div class="scores">
